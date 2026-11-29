@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.txt
+simula_cache
+experimentos
